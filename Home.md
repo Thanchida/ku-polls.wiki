@@ -2,4 +2,4 @@
 
 [[Project Plan]]
 
-[[Requirments]]
+[[Requirements]]
