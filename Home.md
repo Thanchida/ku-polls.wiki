@@ -1,5 +1,9 @@
-[[Vision and Scope]]
+# KU POLLS Project
 
-[[Project Plan]]
+## Table of contents
+1. [[Vision and Scope]]
 
-[[Requirements]]
+2. [[Project Plan]]
+    * [[Iteration 1 Plan]]
+
+3. [[Requirements]]
