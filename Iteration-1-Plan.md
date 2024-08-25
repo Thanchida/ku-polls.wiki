@@ -5,6 +5,15 @@ Revised: 25 Aug 2024
 ## Goal
 Create a polls app by following the Django tutorial. This app will allow users to select a question to vote on from a list of questions and view the total vote results.
 ## Milestone
+| **Milestone** | **Description** | **Completion Date** |
+|---------------------|---------------------|---------------------|
+| **Setup**       | Create the Django project       | 21 Aug 2024       |
+| **Implement poll model**       | Implement poll model and apply database migration       |    21 Aug 2024   |
+| **Setup admin** | Apply Django admin to manage question and choice | 21 Aug 2024|
+| **Implement poll views**        | Implement poll view and create templates to display question and choice       | 24 Aug 2024       |
+| **Testing** | Write and run tests to check that every feature is work perfectly | 24 Aug 2024|
+
+
 ## Features
 1. Display a list of poll questions with multiple choices.
 2. Visiter should select a poll question and select (“vote”) for a choice. The vote is added to the total for that choice.
