@@ -6,4 +6,4 @@
 2. **[[Project Plan]]**  : Project plan and timeline
     * [[Iteration 1 Plan]]
 
-3. **[[Requirements]]**  :  
+3. **[[Requirements]]**  : Functional requirements for the application
