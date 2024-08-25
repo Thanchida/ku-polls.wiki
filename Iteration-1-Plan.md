@@ -12,3 +12,15 @@ Create a polls app by following the Django tutorial. This app will allow users t
 4. Each poll has a publication date (start date) & is visible only on or after this date.
 5. Poll questions and choices should be added or changed using the admin interface.
 ## Acceptance Criteria
+1. **Display A list of poll question**
+* **Given** user open the polls page.
+* **When** the page loads.
+* **Then** display a list of available poll questions.
+2. **Voting**
+* **Given** use select a poll question.
+* **When** user select a choice and submit their vote.
+* **Then** the vote is recorded and update the total vote for this question.
+3. **Voting results**
+* **Given** user has already submitted their vote.
+* **When** the results page loads.
+* **Then** display the total vote of each choice.
