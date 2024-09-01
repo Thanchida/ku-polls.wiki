@@ -7,10 +7,10 @@ Add an end date to polls, improve the navigation and page layout, and add some u
 ## Milestone
 | **Milestone** | **Description** | **Completion Date** |
 |---------------------|---------------------|---------------------|
-| **Implement poll model**       | Add end date to polls      | 30 Aug 2024       |
-| **Improve navigation**       | User can open website by use base URL of the web site      |    31 Aug 2024   |
-| **Improve page layout** | Add 'back to index page' button and improve result page by show a result in table form | 31 Aug 2024|
-| **Testing** | Write and run tests to check that every feature is work perfectly | 1 Sep 2024|
+| **Implement poll model**       | Add an end date to polls      | 30 Aug 2024       |
+| **Improve navigation**       | Allow users to open the website using the base URL     |    31 Aug 2024   |
+| **Improve page layout** | Add a "Back to Index" button and display poll results in a table format | 31 Aug 2024|
+| **Testing** | Write and run tests to ensure all features work as expected | 1 Sep 2024|
 
 
 ## Features
@@ -19,15 +19,15 @@ Add an end date to polls, improve the navigation and page layout, and add some u
 3. The user should be allowed to vote only once.
 4. The user should be able to view the status of each question (Open or Closed).
 ## Acceptance Criteria
-1. **Access the website by using the base URL**
-* **Given** user open the polls page.
-* **When** the page loads.
-* **Then** display a list of available poll questions.
-2. **Voting**
-* **Given** use select a poll question.
-* **When** user select a choice and submit their vote.
-* **Then** the vote is recorded and update the total vote for this question.
-3. **Voting results**
-* **Given** user has already submitted their vote.
-* **When** the results page loads.
-* **Then** display the total vote of each choice.
+1. **Access the website**
+* **Given** user access the website using the base URL.
+* **When** the homepage loads.
+* **Then** user should be directed to index page.
+2. **Viewing poll status**
+* **Given** user is viewing the list of polls.
+* **When** the polls are displayed.
+* **Then** the status of each poll (Open or Close) should appear.
+3. **Voting Restriction**
+* **Given** user has already voted on a poll.
+* **When** user attempt to vote again.
+* **Then** system should prevent user from voting again.
