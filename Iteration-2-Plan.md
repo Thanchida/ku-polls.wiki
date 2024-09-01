@@ -14,11 +14,10 @@ Add an end date to polls, improve the navigation and page layout, and add some u
 
 
 ## Features
-1. Display a list of poll questions with multiple choices.
-2. Visiter should select a poll question and select (“vote”) for a choice. The vote is added to the total for that choice.
-3. Visitor should see total votes for each choice in a poll.
-4. Each poll has a publication date (start date) & is visible only on or after this date.
-5. Poll questions and choices should be added or changed using the admin interface.
+1. The user should access the website using the base URL.
+2. Visitor should see the results of each poll.
+3. The user should be allowed to vote only once.
+4. The user should be able to view the status of each question (Open or Closed).
 ## Acceptance Criteria
 1. **Display A list of poll question**
 * **Given** user open the polls page.
