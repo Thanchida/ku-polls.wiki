@@ -1,4 +1,4 @@
-# KU POLLS Iteration 1 Plan
+# KU POLLS Iteration 2 Plan
 Author: Thanchida Amornpitakwong
 
 Revised: 1 Sep 2024
@@ -7,10 +7,10 @@ Add an end date to polls, improve the navigation and page layout, and add some u
 ## Milestone
 | **Milestone** | **Description** | **Completion Date** |
 |---------------------|---------------------|---------------------|
-| **Implement poll model**       | Add end date to polls      | 21 Aug 2024       |
-| **Improve navigation**       | User can open website by use base URL of the web site      |    21 Aug 2024   |
-| **Improve page layout** | Add 'back to index page' button and improve result page by show a result in table form | 21 Aug 2024|
-| **Testing** | Write and run tests to check that every feature is work perfectly | 24 Aug 2024|
+| **Implement poll model**       | Add end date to polls      | 30 Aug 2024       |
+| **Improve navigation**       | User can open website by use base URL of the web site      |    31 Aug 2024   |
+| **Improve page layout** | Add 'back to index page' button and improve result page by show a result in table form | 31 Aug 2024|
+| **Testing** | Write and run tests to check that every feature is work perfectly | 1 Sep 2024|
 
 
 ## Features
