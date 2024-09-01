@@ -19,7 +19,7 @@ Add an end date to polls, improve the navigation and page layout, and add some u
 3. The user should be allowed to vote only once.
 4. The user should be able to view the status of each question (Open or Closed).
 ## Acceptance Criteria
-1. **Display A list of poll question**
+1. **Access the website by using the base URL**
 * **Given** user open the polls page.
 * **When** the page loads.
 * **Then** display a list of available poll questions.
