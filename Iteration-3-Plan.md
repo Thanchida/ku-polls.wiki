@@ -1,4 +1,4 @@
-# KU POLLS Iteration 1 Plan
+# KU POLLS Iteration 3 Plan
 Author: Thanchida Amornpitakwong
 
 Revised: 7 sep 2024
