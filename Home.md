@@ -9,3 +9,4 @@
     * [[Iteration 3 Plan]]
 
 3. **[[Requirements]]**  : Functional requirements for the application
+4. **[[Domain Model]]**  : Model for each iteration
