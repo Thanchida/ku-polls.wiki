@@ -3,7 +3,7 @@ Author: Thanchida Amornpitakwong
 
 Revised: 15 sep 2024
 ## Goal
-Implement user authentication for login and logout, and develop a voting system that allows each user to vote once per question and change their vote until the question’s end date.
+Ensure clean and well-structured code by following flake8 standards, verifying that all functions work as expected
 ## Milestone
 | **Milestone** | **Description** | **Completion Date** |
 |---------------------|---------------------|---------------------|
