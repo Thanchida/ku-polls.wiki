@@ -14,10 +14,9 @@ Ensure clean and well-structured code by following flake8 standards, verifying t
 
 
 ## Features
-1. Users must log in before they can vote.
-2. Each user is allowed to vote only once per question.
-3. Users can change their vote anytime before the question's end date.
-4. Visitors should view the results for each question.
+1. On the index page, the poll question list is sorted from newest to oldest.
+2. Show an error message if the user clicks submit vote before selecting a choice
 
 ## Acceptance Criteria
+The website runs successfully, displaying everything as expected (CSS, HTML formatting), and all features are working correctly. Actions have passed.
 
