@@ -3,13 +3,14 @@ Author: Thanchida Amornpitakwong
 
 Revised: 15 sep 2024
 ## Goal
-Ensure clean and well-structured code by following flake8 standards, verifying that all functions work as expected
+Ensure clean and well-structured code by following flake8 standards, verifying that all functions work as expected, and adding environment variables for actions.
+
 ## Milestone
-| **Milestone** | **Description** | **Completion Date** |
-|---------------------|---------------------|---------------------|
-| **Implement user authentication**       | Create login page       | 3 Sep 2024       |
-| **Implement voting function**       | Add functionality to allow users to vote once, change their choice, and display previous choices      |    4 Aug 2024   |
-| **Testing** | Write and run tests to check that every feature is work perfectly | 8 Sep 2024|
+| **Milestone** |**Description**|
+|---------------------|-----------|
+| Code clean up       | clean code by following flake8|
+| Externalized action variables| Update the code to retrieve values from environment variables.|
+
 
 
 ## Features
