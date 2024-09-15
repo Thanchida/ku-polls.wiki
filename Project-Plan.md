@@ -49,8 +49,8 @@ Each iteration starts on Monday and ends on Sunday.
 
 ## Technology and Tools
 
-- The application is written in Java using the Play web framework.
-- Bitbucket for source code management, issue tracking, and automated testing.
+- The application is written in Python using Django.
+- GitHub for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - Pycharm IDE for coding and running tests.
