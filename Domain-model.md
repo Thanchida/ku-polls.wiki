@@ -12,3 +12,6 @@ def votes(choice: Choice) -> int:
     """Return the total number of votes for this choice."""
     return choice.vote_set.count()
 ```
+## Iteration 4 domain model
+![iteration4](https://github.com/user-attachments/assets/9405bd85-baaa-426c-9c7c-01b738ac41a3)
+
