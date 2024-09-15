@@ -4,5 +4,5 @@
 4. No new responses or changes to existing ones can be made after the poll has closed.
 5. Poll questions are hidden until their specified start date.
 6. Poll results should be accessible to everyone anytime after the poll starts, but only authorized users can submit votes.
-7. Voting may be restricted to individuals with a KU login.
+7. Voting is open to everyone, without the need for a KU login.
 8. The application will be designed for portability with a straightforward installation process.
